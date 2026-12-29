@@ -1,0 +1,4 @@
+{"question": "How much are fees for international students?", "expected": "22,000", "match": "text"}
+{"question": "Is there a scholarship for overseas applicants?", "expected": "International Excellence Scholarship", "match": "text"}
+{"question": "Will I get a room in halls?", "expected": "guaranteed a room", "match": "text"}
+{"question": "When can I visit the campus?", "expected": "Wednesday and Saturday", "match": "text"}
